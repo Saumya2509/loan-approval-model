@@ -1,0 +1,51 @@
+gender,married,education,income,loan_amount,credit_score,employment_years,loan_status
+Male,Yes,Graduate,50000,200,750,5,1
+Female,No,Graduate,40000,150,700,3,1
+Male,Yes,Not Graduate,30000,180,650,2,0
+Male,Yes,Graduate,80000,250,800,7,1
+Female,No,Graduate,35000,120,680,2,1
+Male,Yes,Graduate,45000,200,720,4,1
+Female,No,Not Graduate,25000,100,600,1,0
+Male,Yes,Graduate,90000,300,820,8,1
+Female,No,Graduate,42000,130,710,3,1
+Male,Yes,Graduate,60000,220,740,6,1
+Male,No,Graduate,32000,140,660,2,0
+Female,Yes,Graduate,48000,180,730,4,1
+Male,Yes,Not Graduate,28000,160,640,2,0
+Female,No,Graduate,37000,120,690,2,1
+Male,Yes,Graduate,75000,260,790,6,1
+Female,No,Graduate,39000,140,700,3,1
+Male,Yes,Graduate,52000,210,720,5,1
+Female,Yes,Not Graduate,27000,110,610,1,0
+Male,Yes,Graduate,68000,240,760,6,1
+Female,No,Graduate,41000,130,705,3,1
+Male,Yes,Graduate,58000,220,735,5,1
+Female,No,Graduate,36000,125,690,2,1
+Male,Yes,Not Graduate,29000,150,650,2,0
+Male,Yes,Graduate,82000,280,810,7,1
+Female,No,Graduate,43000,135,715,3,1
+Male,Yes,Graduate,61000,230,745,5,1
+Female,Yes,Graduate,47000,175,725,4,1
+Male,Yes,Not Graduate,26000,120,620,1,0
+Female,No,Graduate,38000,140,700,2,1
+Male,Yes,Graduate,70000,250,780,6,1
+Male,No,Graduate,34000,160,670,3,0
+Female,Yes,Graduate,46000,180,720,4,1
+Male,Yes,Graduate,55000,210,730,5,1
+Female,No,Graduate,41000,130,705,2,1
+Male,Yes,Not Graduate,27000,150,640,2,0
+Male,Yes,Graduate,76000,260,800,7,1
+Female,No,Graduate,39000,140,695,3,1
+Male,Yes,Graduate,62000,230,750,5,1
+Female,Yes,Graduate,48000,180,725,4,1
+Male,Yes,Not Graduate,28000,120,630,1,0
+Male,Yes,Graduate,81000,270,810,7,1
+Female,No,Graduate,42000,135,710,3,1
+Male,Yes,Graduate,59000,220,740,5,1
+Female,No,Graduate,37000,125,690,2,1
+Male,Yes,Not Graduate,30000,160,650,2,0
+Male,Yes,Graduate,83000,280,820,8,1
+Female,Yes,Graduate,50000,190,730,4,1
+Male,No,Graduate,35000,150,670,3,0
+Female,No,Graduate,41000,135,705,2,1
+Male,Yes,Graduate,67000,240,760,6,1
